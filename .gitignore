@@ -1,0 +1,11 @@
+# Keil uVision build output and per-user files
+*.o
+*.d
+*.axf
+*.map
+*.lnp
+*.dep
+*.iex
+*.build_log.htm
+Codes/Proje.htm
+*.uvguix.*
